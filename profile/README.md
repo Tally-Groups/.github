@@ -1,6 +1,6 @@
 # Rowhouse
 
-**Rowhouse is financial and operational infrastructure for student organizations.**
+**Rowhouse is the financial and operational infrastructure for student organizations.**
 
 We help clubs, fraternities, teams, and communities run like modern startups — with built-in payments, shared banking tools, and operational software designed for how student groups actually work.
 
